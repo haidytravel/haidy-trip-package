@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic-ai-slim
+langchain-core
+pillow
+arabic-reshaper
+python-bidi
+python-multipart
